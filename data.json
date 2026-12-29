@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28T22:37:36.680Z",
+  "updatedAt": "2026-12-29T04:42:25.102Z",
   "sourceStatus": {
     "mu": {
-      "checkedAt": "2026-12-28T22:37:28.391Z",
-      "count": 9,
+      "checkedAt": "2026-12-29T04:42:13.505Z",
+      "count": 3,
       "error": null,
       "note": "ตรวจพบประกาศที่มีวันปิดรับและประเภทการจ้างยืนยันได้"
     },
     "tu": {
-      "checkedAt": "2026-12-28T22:36:36.050Z",
+      "checkedAt": "2026-12-29T04:41:21.493Z",
       "count": 5,
       "error": null,
       "note": "ตรวจพบประกาศที่มีวันปิดรับและประเภทการจ้างยืนยันได้"
@@ -18,14 +18,14 @@
       "count": 0,
       "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:03.783Z"
+      "attemptedAt": "2026-12-29T04:40:54.350Z"
     },
     "cmu": {
       "error": "CERT_HAS_EXPIRED",
-      "attemptedAt": "2026-12-28T22:35:57.980Z"
+      "attemptedAt": "2026-12-29T04:40:46.213Z"
     },
     "psu": {
-      "checkedAt": "2026-12-28T22:36:33.994Z",
+      "checkedAt": "2026-12-29T04:41:18.799Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -35,40 +35,40 @@
       "count": 14,
       "error": "ETIMEDOUT",
       "note": "ตรวจพบประกาศที่มีวันปิดรับและประเภทการจ้างยืนยันได้",
-      "attemptedAt": "2026-12-28T22:36:13.488Z"
+      "attemptedAt": "2026-12-29T04:41:03.043Z"
     },
     "uni-6e116dae41": {
-      "checkedAt": "2026-12-28T22:36:26.490Z",
+      "checkedAt": "2026-12-29T04:41:14.098Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-5fb0f223cd": {
-      "checkedAt": "2026-12-28T22:36:22.078Z",
+      "checkedAt": "2026-12-29T04:41:12.773Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-65b0fa43b3": {
-      "checkedAt": "2026-12-28T22:36:25.043Z",
+      "checkedAt": "2026-12-29T04:41:13.273Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-ee80dd5268": {
-      "checkedAt": "2026-12-28T22:36:34.480Z",
+      "checkedAt": "2026-12-29T04:41:20.027Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-b2ae30525e": {
-      "checkedAt": "2026-12-28T22:36:32.355Z",
+      "checkedAt": "2026-12-29T04:41:17.097Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-97dd0fd253": {
-      "checkedAt": "2026-12-28T22:36:46.678Z",
+      "checkedAt": "2026-12-29T04:41:34.016Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -78,10 +78,10 @@
       "count": 0,
       "error": "HTTP 403",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:35:59.926Z"
+      "attemptedAt": "2026-12-29T04:40:49.187Z"
     },
     "uni-2b3e07c732": {
-      "attemptedAt": "2026-12-28T22:35:57.495Z",
+      "attemptedAt": "2026-12-29T04:40:45.744Z",
       "error": "ENOTFOUND"
     },
     "uni-8089096eb2": {
@@ -89,17 +89,16 @@
       "count": 0,
       "error": "HTTP 403",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:35:59.900Z"
+      "attemptedAt": "2026-12-29T04:40:49.459Z"
     },
     "uni-88991a3422": {
-      "checkedAt": "2026-12-28T11:44:39.850Z",
+      "checkedAt": "2026-12-29T04:41:11.275Z",
       "count": 0,
-      "error": "ECONNREFUSED",
-      "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:38.280Z"
+      "error": null,
+      "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-b0e11e2bfe": {
-      "attemptedAt": "2026-12-28T22:35:57.820Z",
+      "attemptedAt": "2026-12-29T04:40:46.059Z",
       "error": "HTTP 403"
     },
     "uni-4728fcc45d": {
@@ -107,28 +106,28 @@
       "count": 0,
       "error": "HTTP 403",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:00.367Z"
+      "attemptedAt": "2026-12-29T04:40:49.963Z"
     },
     "uni-bddee7d18d": {
-      "checkedAt": "2026-12-28T22:37:01.084Z",
+      "checkedAt": "2026-12-29T04:41:48.843Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-e53ecc68c1": {
-      "checkedAt": "2026-12-28T22:36:45.354Z",
+      "checkedAt": "2026-12-29T04:41:31.868Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-f1159a4b45": {
-      "checkedAt": "2026-12-28T22:36:31.035Z",
+      "checkedAt": "2026-12-29T04:41:16.501Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-a941fc504d": {
-      "checkedAt": "2026-12-28T22:37:13.288Z",
+      "checkedAt": "2026-12-29T04:42:01.194Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -138,10 +137,10 @@
       "count": 0,
       "error": "HTTP 403",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:00.257Z"
+      "attemptedAt": "2026-12-29T04:40:50.263Z"
     },
     "uni-d448d83f00": {
-      "checkedAt": "2026-12-28T22:36:35.282Z",
+      "checkedAt": "2026-12-29T04:41:20.812Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -151,23 +150,23 @@
       "count": 0,
       "error": "ETIMEDOUT",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:12.685Z"
+      "attemptedAt": "2026-12-29T04:41:02.286Z"
     },
     "uni-2d7c6a5bef": {
       "checkedAt": "2026-11-15T02:26:26.861Z",
       "count": 0,
       "error": "UND_ERR_CONNECT_TIMEOUT",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:10.187Z"
+      "attemptedAt": "2026-12-29T04:40:58.941Z"
     },
     "uni-07eadc3f3c": {
-      "checkedAt": "2026-12-28T22:37:25.040Z",
+      "checkedAt": "2026-12-29T04:42:15.270Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-91db5a6bf1": {
-      "checkedAt": "2026-12-28T22:36:28.652Z",
+      "checkedAt": "2026-12-29T04:41:15.392Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -177,56 +176,56 @@
       "count": 1,
       "error": "UND_ERR_CONNECT_TIMEOUT",
       "note": "ตรวจพบประกาศที่มีวันปิดรับและประเภทการจ้างยืนยันได้",
-      "attemptedAt": "2026-12-28T22:36:20.669Z"
+      "attemptedAt": "2026-12-29T04:41:09.931Z"
     },
     "uni-5dcb9dd20b": {
-      "checkedAt": "2026-12-28T22:37:19.084Z",
+      "checkedAt": "2026-12-29T04:42:09.041Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-ded3d06907": {
-      "checkedAt": "2026-12-28T22:36:32.827Z",
+      "checkedAt": "2026-12-29T04:41:29.339Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-d68d434eb4": {
-      "checkedAt": "2026-12-28T22:36:50.073Z",
+      "checkedAt": "2026-12-29T04:41:41.794Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-3e9b3e30b8": {
-      "checkedAt": "2026-12-28T22:36:43.145Z",
+      "checkedAt": "2026-12-29T04:41:29.436Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-0132ce08ff": {
-      "attemptedAt": "2026-12-28T22:35:57.647Z",
+      "attemptedAt": "2026-12-29T04:40:45.992Z",
       "error": "HTTP 403"
     },
     "uni-eb17f63d99": {
-      "checkedAt": "2026-12-28T22:36:57.447Z",
+      "checkedAt": "2026-12-29T04:41:40.517Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-a572a6953c": {
-      "checkedAt": "2026-12-28T22:36:52.534Z",
+      "checkedAt": "2026-12-29T04:41:41.196Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-a173eff89d": {
-      "checkedAt": "2026-12-28T22:37:32.341Z",
+      "checkedAt": "2026-12-29T04:42:20.620Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-0725423fa4": {
-      "checkedAt": "2026-12-28T22:37:10.410Z",
+      "checkedAt": "2026-12-29T04:42:02.698Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -236,34 +235,34 @@
       "count": 0,
       "error": "UND_ERR_CONNECT_TIMEOUT",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:10.186Z"
+      "attemptedAt": "2026-12-29T04:40:59.439Z"
     },
     "uni-bee9f02096": {
-      "checkedAt": "2026-12-28T22:36:36.077Z",
+      "checkedAt": "2026-12-29T04:41:22.047Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-247f374984": {
-      "checkedAt": "2026-12-28T22:36:31.676Z",
+      "checkedAt": "2026-12-29T04:41:16.763Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-1a1df47707": {
-      "checkedAt": "2026-12-28T22:37:21.935Z",
+      "checkedAt": "2026-12-29T04:42:09.027Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-aec9ad898c": {
-      "checkedAt": "2026-12-28T22:36:30.490Z",
+      "checkedAt": "2026-12-29T04:41:19.037Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-d32cf5a1e3": {
-      "attemptedAt": "2026-12-28T22:35:57.709Z",
+      "attemptedAt": "2026-12-29T04:40:46.032Z",
       "error": "HTTP 403"
     },
     "uni-23fc75de92": {
@@ -271,10 +270,10 @@
       "count": 0,
       "error": "UND_ERR_CONNECT_TIMEOUT",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:20.670Z"
+      "attemptedAt": "2026-12-29T04:41:09.432Z"
     },
     "uni-8f3a76006e": {
-      "checkedAt": "2026-12-28T22:36:59.586Z",
+      "checkedAt": "2026-12-29T04:41:43.087Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -284,42 +283,42 @@
       "count": 0,
       "error": "HTTP 403",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:01.025Z"
+      "attemptedAt": "2026-12-29T04:40:50.781Z"
     },
     "uni-b583198e4b": {
       "checkedAt": "2026-11-15T02:26:37.957Z",
       "count": 0,
       "error": "HTTP 403",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:01.137Z"
+      "attemptedAt": "2026-12-29T04:40:50.912Z"
     },
     "uni-ada4646731": {
       "checkedAt": "2026-12-11T10:57:14.269Z",
       "count": 0,
       "error": "HTTP 502",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:05.696Z"
+      "attemptedAt": "2026-12-29T04:40:56.386Z"
     },
     "uni-ab4ee759ce": {
-      "checkedAt": "2026-12-28T22:36:41.479Z",
+      "checkedAt": "2026-12-29T04:41:31.725Z",
       "count": 24,
       "error": null,
       "note": "ตรวจพบประกาศที่มีวันปิดรับและประเภทการจ้างยืนยันได้"
     },
     "uni-c15e36480a": {
-      "checkedAt": "2026-12-28T22:36:39.017Z",
+      "checkedAt": "2026-12-29T04:41:26.252Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-c3e2fb2348": {
-      "checkedAt": "2026-12-28T22:36:29.884Z",
+      "checkedAt": "2026-12-29T04:41:15.999Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-f2f49ec6a4": {
-      "checkedAt": "2026-12-28T22:37:00.273Z",
+      "checkedAt": "2026-12-29T04:41:49.791Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -329,30 +328,30 @@
       "count": 0,
       "error": "UND_ERR_CONNECT_TIMEOUT",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:25.162Z"
+      "attemptedAt": "2026-12-29T04:41:14.428Z"
     },
     "uni-c87bcb4fcc": {
       "checkedAt": "2026-11-15T02:26:42.615Z",
       "count": 0,
       "error": "HTTP 403",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:01.307Z"
+      "attemptedAt": "2026-12-29T04:40:51.066Z"
     },
     "uni-3ad55091e6": {
       "checkedAt": "2026-12-18T22:51:56.505Z",
       "count": 0,
       "error": "HTTP 403",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:10.532Z"
+      "attemptedAt": "2026-12-29T04:40:59.285Z"
     },
     "uni-b6ce9ffb1c": {
-      "checkedAt": "2026-12-28T22:36:36.824Z",
+      "checkedAt": "2026-12-29T04:41:22.741Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-bcc55cfbb5": {
-      "checkedAt": "2026-12-28T22:37:09.646Z",
+      "checkedAt": "2026-12-29T04:42:02.886Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -362,33 +361,32 @@
       "count": 0,
       "error": "ETIMEDOUT",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:14.909Z"
+      "attemptedAt": "2026-12-29T04:41:04.338Z"
     },
     "uni-05b55cfa8b": {
-      "checkedAt": "2026-12-28T11:45:07.590Z",
+      "checkedAt": "2026-12-29T04:41:22.724Z",
       "count": 0,
-      "error": "The operation was aborted due to timeout",
-      "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:37:18.636Z"
+      "error": null,
+      "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-a13ec4e050": {
-      "checkedAt": "2026-12-28T22:37:14.067Z",
+      "checkedAt": "2026-12-29T04:42:02.372Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-f76b405af5": {
-      "attemptedAt": "2026-12-28T22:35:57.681Z",
+      "attemptedAt": "2026-12-29T04:40:46.161Z",
       "error": "ENOTFOUND"
     },
     "uni-ce07d885cf": {
-      "checkedAt": "2026-12-28T22:36:33.083Z",
+      "checkedAt": "2026-12-29T04:41:18.326Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-677d80837e": {
-      "checkedAt": "2026-12-28T22:36:48.587Z",
+      "checkedAt": "2026-12-29T04:41:36.601Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -398,26 +396,26 @@
       "count": 0,
       "error": "UND_ERR_CONNECT_TIMEOUT",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:24.663Z"
+      "attemptedAt": "2026-12-29T04:41:14.427Z"
     },
     "uni-151e4e31b1": {
-      "checkedAt": "2026-12-28T22:37:27.260Z",
+      "checkedAt": "2026-12-29T04:42:11.466Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-e3abe9698e": {
-      "attemptedAt": "2026-12-28T22:35:58.750Z",
+      "attemptedAt": "2026-12-29T04:40:47.286Z",
       "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
     },
     "uni-a913541431": {
-      "checkedAt": "2026-12-28T22:37:08.369Z",
+      "checkedAt": "2026-12-29T04:41:59.924Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-e3950c4d47": {
-      "checkedAt": "2026-12-28T22:37:03.322Z",
+      "checkedAt": "2026-12-29T04:41:51.128Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -427,24 +425,24 @@
       "count": 0,
       "error": "UND_ERR_CONNECT_TIMEOUT",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:10.685Z"
+      "attemptedAt": "2026-12-29T04:41:00.439Z"
     },
     "uni-1a48df3099": {
       "checkedAt": "2026-11-15T02:27:10.599Z",
       "count": 0,
       "error": "ETIMEDOUT",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:02.024Z"
+      "attemptedAt": "2026-12-29T04:40:51.789Z"
     },
     "uni-eabdb330fd": {
       "checkedAt": "2026-12-27T05:55:41.157Z",
       "count": 0,
       "error": "UND_ERR_CONNECT_TIMEOUT",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:23.665Z"
+      "attemptedAt": "2026-12-29T04:41:13.428Z"
     },
     "uni-8d993c15cd": {
-      "checkedAt": "2026-12-28T22:37:32.363Z",
+      "checkedAt": "2026-12-29T04:42:23.015Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -454,10 +452,10 @@
       "count": 0,
       "error": "ETIMEDOUT",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:13.213Z"
+      "attemptedAt": "2026-12-29T04:41:02.789Z"
     },
     "uni-56ff321590": {
-      "attemptedAt": "2026-12-28T22:35:58.089Z",
+      "attemptedAt": "2026-12-29T04:40:46.511Z",
       "error": "HTTP 403"
     },
     "uni-259c605f7a": {
@@ -465,35 +463,35 @@
       "count": 0,
       "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:11.797Z"
+      "attemptedAt": "2026-12-29T04:41:01.408Z"
     },
     "uni-c78c3a1df0": {
       "checkedAt": "2026-11-15T02:27:14.280Z",
       "count": 1,
       "error": "UND_ERR_CONNECT_TIMEOUT",
       "note": "ตรวจพบประกาศที่มีวันปิดรับและประเภทการจ้างยืนยันได้",
-      "attemptedAt": "2026-12-28T22:36:11.184Z"
+      "attemptedAt": "2026-12-29T04:41:00.938Z"
     },
     "uni-bbecac510f": {
-      "checkedAt": "2026-12-28T22:37:05.337Z",
+      "checkedAt": "2026-12-29T04:41:53.338Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-00a23eddf5": {
-      "checkedAt": "2026-12-28T22:36:42.974Z",
+      "checkedAt": "2026-12-29T04:41:28.033Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-792627a29b": {
-      "checkedAt": "2026-12-28T22:37:36.680Z",
+      "checkedAt": "2026-12-29T04:42:25.102Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-d1b69b0011": {
-      "checkedAt": "2026-12-28T22:36:39.725Z",
+      "checkedAt": "2026-12-29T04:41:24.702Z",
       "count": 1,
       "error": null,
       "note": "ตรวจพบประกาศที่มีวันปิดรับและประเภทการจ้างยืนยันได้"
@@ -503,10 +501,10 @@
       "count": 0,
       "error": "HTTP 403",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:01.879Z"
+      "attemptedAt": "2026-12-29T04:40:52.336Z"
     },
     "uni-d47f3ff5a9": {
-      "checkedAt": "2026-12-28T22:36:51.283Z",
+      "checkedAt": "2026-12-29T04:41:39.202Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -516,48 +514,48 @@
       "count": 0,
       "error": "HTTP 403",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:02.215Z"
+      "attemptedAt": "2026-12-29T04:40:52.616Z"
     },
     "uni-b4a72ba15a": {
-      "attemptedAt": "2026-12-28T22:35:59.318Z",
+      "attemptedAt": "2026-12-29T04:40:48.040Z",
       "error": "ETIMEDOUT"
     },
     "uni-0e8e779ba5": {
-      "checkedAt": "2026-12-28T22:36:50.361Z",
+      "checkedAt": "2026-12-29T04:41:37.442Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-a901af23d4": {
-      "checkedAt": "2026-12-28T22:36:44.011Z",
+      "checkedAt": "2026-12-29T04:41:29.061Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-750275f7a6": {
-      "checkedAt": "2026-12-28T22:37:01.873Z",
+      "checkedAt": "2026-12-29T04:41:52.663Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-e23c2c7d57": {
-      "attemptedAt": "2026-12-28T22:35:59.026Z",
+      "attemptedAt": "2026-12-29T04:40:47.535Z",
       "error": "ETIMEDOUT"
     },
     "uni-323b3349a0": {
-      "checkedAt": "2026-12-28T22:37:03.634Z",
+      "checkedAt": "2026-12-29T04:41:52.398Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-3b025af6a1": {
-      "checkedAt": "2026-12-28T22:37:08.674Z",
+      "checkedAt": "2026-12-29T04:41:57.645Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-10aa8cb350": {
-      "checkedAt": "2026-12-28T22:36:49.710Z",
+      "checkedAt": "2026-12-29T04:41:37.276Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -567,10 +565,10 @@
       "count": 0,
       "error": "ETIMEDOUT",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:14.603Z"
+      "attemptedAt": "2026-12-29T04:41:03.982Z"
     },
     "uni-38053689e7": {
-      "checkedAt": "2026-12-28T22:36:39.930Z",
+      "checkedAt": "2026-12-29T04:41:53.052Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -580,74 +578,74 @@
       "count": 0,
       "error": "ETIMEDOUT",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:12.146Z"
+      "attemptedAt": "2026-12-29T04:41:01.754Z"
     },
     "uni-2e972fa830": {
-      "checkedAt": "2026-12-28T22:36:26.659Z",
+      "checkedAt": "2026-12-29T04:41:14.767Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-01cc1024bf": {
-      "checkedAt": "2026-12-28T22:36:27.619Z",
+      "checkedAt": "2026-12-29T04:41:14.782Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-da85b28790": {
-      "checkedAt": "2026-12-28T22:36:32.787Z",
+      "checkedAt": "2026-12-29T04:41:18.827Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-b8ab07cc85": {
-      "checkedAt": "2026-12-28T22:37:06.510Z",
+      "checkedAt": "2026-12-29T04:41:55.260Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-bc06da0a84": {
-      "checkedAt": "2026-12-28T22:37:17.565Z",
+      "checkedAt": "2026-12-29T04:42:08.223Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-6c0e12dbd7": {
-      "checkedAt": "2026-12-28T22:36:37.660Z",
+      "checkedAt": "2026-12-29T04:41:23.434Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-15e4c1fce9": {
-      "checkedAt": "2026-12-28T22:36:35.857Z",
+      "checkedAt": "2026-12-29T04:41:22.161Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-dbea3f4cc2": {
-      "checkedAt": "2026-12-28T22:36:27.730Z",
+      "checkedAt": "2026-12-29T04:41:15.318Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-b620e45653": {
-      "checkedAt": "2026-12-28T22:36:37.674Z",
+      "checkedAt": "2026-12-29T04:41:23.768Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-427ac84880": {
-      "attemptedAt": "2026-12-28T22:35:59.421Z",
+      "attemptedAt": "2026-12-29T04:40:50.100Z",
       "error": "HTTP 403"
     },
     "uni-7b33bfe63c": {
-      "checkedAt": "2026-12-28T22:36:41.093Z",
+      "checkedAt": "2026-12-29T04:41:26.212Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-0c40496376": {
-      "checkedAt": "2026-12-28T22:36:34.674Z",
+      "checkedAt": "2026-12-29T04:41:20.469Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -657,40 +655,40 @@
       "count": 0,
       "error": "ECONNRESET",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:02.955Z"
+      "attemptedAt": "2026-12-29T04:40:53.495Z"
     },
     "uni-0e72ccc894": {
-      "checkedAt": "2026-12-28T22:36:46.539Z",
+      "checkedAt": "2026-12-29T04:41:32.119Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-a170a5e49d": {
-      "checkedAt": "2026-12-28T22:36:28.675Z",
+      "checkedAt": "2026-12-29T04:41:15.234Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-90fab7802a": {
-      "checkedAt": "2026-12-28T22:36:39.993Z",
+      "checkedAt": "2026-12-29T04:41:25.343Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-342b9ccad6": {
-      "checkedAt": "2026-12-28T22:36:30.533Z",
+      "checkedAt": "2026-12-29T04:41:17.324Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-eb379dd6f5": {
-      "checkedAt": "2026-12-28T22:36:19.531Z",
+      "checkedAt": "2026-12-29T04:41:11.753Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-df90e1724b": {
-      "attemptedAt": "2026-12-28T22:35:57.980Z",
+      "attemptedAt": "2026-12-29T04:40:46.213Z",
       "error": "ยังไม่มีเว็บไซต์ต้นทางที่ยืนยันได้"
     },
     "uni-785057c257": {
@@ -698,16 +696,16 @@
       "count": 0,
       "error": "UND_ERR_CONNECT_TIMEOUT",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:16.176Z"
+      "attemptedAt": "2026-12-29T04:41:06.434Z"
     },
     "uni-7ddcb6f21f": {
-      "checkedAt": "2026-12-28T22:37:23.748Z",
+      "checkedAt": "2026-12-29T04:42:14.486Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-fac8046532": {
-      "checkedAt": "2026-12-28T22:36:48.282Z",
+      "checkedAt": "2026-12-29T04:41:34.498Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -717,10 +715,10 @@
       "count": 0,
       "error": "ETIMEDOUT",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:13.788Z"
+      "attemptedAt": "2026-12-29T04:41:03.580Z"
     },
     "uni-3f6d08e494": {
-      "checkedAt": "2026-12-28T22:36:45.338Z",
+      "checkedAt": "2026-12-29T04:41:31.237Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -730,30 +728,30 @@
       "count": 0,
       "error": "HTTP 403",
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:02.564Z"
+      "attemptedAt": "2026-12-29T04:40:53.400Z"
     },
     "uni-e8900442ff": {
-      "checkedAt": "2026-12-28T22:36:44.872Z",
+      "checkedAt": "2026-12-29T04:41:30.415Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-d4f3f6c69c": {
-      "checkedAt": "2026-12-28T22:36:58.493Z",
+      "checkedAt": "2026-12-29T04:41:41.303Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-bb0f31210f": {
-      "attemptedAt": "2026-12-28T22:35:59.327Z",
+      "attemptedAt": "2026-12-29T04:40:48.066Z",
       "error": "ENOTFOUND"
     },
     "uni-ae40b6c034": {
-      "attemptedAt": "2026-12-28T22:35:59.701Z",
+      "attemptedAt": "2026-12-29T04:40:48.423Z",
       "error": "HTTP 403"
     },
     "uni-5859f53fe4": {
-      "checkedAt": "2026-12-28T22:36:45.396Z",
+      "checkedAt": "2026-12-29T04:41:36.101Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -763,27 +761,26 @@
       "count": 3,
       "error": "UND_ERR_CONNECT_TIMEOUT",
       "note": "ตรวจพบประกาศที่มีวันปิดรับและประเภทการจ้างยืนยันได้",
-      "attemptedAt": "2026-12-28T22:36:12.681Z"
+      "attemptedAt": "2026-12-29T04:41:03.436Z"
     },
     "uni-09814f9005": {
-      "attemptedAt": "2026-12-28T22:35:59.866Z",
+      "attemptedAt": "2026-12-29T04:40:48.927Z",
       "error": "HTTP 403"
     },
     "uni-d63bb5e4e4": {
-      "checkedAt": "2026-12-28T11:44:28.617Z",
+      "checkedAt": "2026-12-29T04:41:08.746Z",
       "count": 0,
-      "error": "UND_ERR_CONNECT_TIMEOUT",
-      "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง",
-      "attemptedAt": "2026-12-28T22:36:32.154Z"
+      "error": null,
+      "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-3db9c62da0": {
-      "checkedAt": "2026-12-28T22:36:39.503Z",
+      "checkedAt": "2026-12-29T04:41:24.324Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
     },
     "uni-fa845fb589": {
-      "checkedAt": "2026-12-28T22:36:48.069Z",
+      "checkedAt": "2026-12-29T04:41:34.397Z",
       "count": 0,
       "error": null,
       "note": "ยังไม่พบประกาศที่ระบบยืนยันได้ กรุณาเปิดเว็บต้นทาง"
@@ -815,10 +812,10 @@
       "deadline": "2026-12-29",
       "apply_url": "https://muhr.mahidol.ac.th/E-Recruitment/user/job/view.php?id=14964",
       "source_url": "https://muhr.mahidol.ac.th/E-Recruitment/index.php",
-      "checkedAt": "2026-12-28T22:37:26.861Z",
+      "checkedAt": "2026-12-29T04:42:12.730Z",
       "firstSeen": "2026-12-28T11:45:26.054Z",
       "employment": "university_employee",
-      "fingerprint": "246114ff573e9ce78a8d9e1a422f0eafae7e2ee819e52fdb618f7eeb714d1895"
+      "fingerprint": "681d5d20ca5ae87fe22bc623a54512db2cb5a1749ce6f0500e71d3e8ab26f621"
     },
     {
       "id": "tu-244",
@@ -830,7 +827,7 @@
       "deadline": "2026-12-30",
       "apply_url": "https://hrmd.person.tu.ac.th/hrmd/pdf/recruit/inTU/other/2026-10-15-11-26-27-recruitment_244.pdf",
       "source_url": "https://hrmd.person.tu.ac.th/hrmd/inform.php?vsite=recruitment2",
-      "checkedAt": "2026-12-28T22:36:36.050Z",
+      "checkedAt": "2026-12-29T04:41:21.493Z",
       "firstSeen": "2026-11-15T02:27:50.817Z",
       "employment": "university_employee",
       "fingerprint": "58673fa0c2fd2c65fabaa1f49f1d9e4ab99f9d62b8893662ef54f9dc4fd2513d"
@@ -845,7 +842,7 @@
       "deadline": "2026-12-30",
       "apply_url": "https://hrmd.person.tu.ac.th/hrmd/pdf/recruit/inTU/other/2026-10-27-16-11-36-recruitment_250.pdf",
       "source_url": "https://hrmd.person.tu.ac.th/hrmd/inform.php?vsite=recruitment2",
-      "checkedAt": "2026-12-28T22:36:36.050Z",
+      "checkedAt": "2026-12-29T04:41:21.493Z",
       "firstSeen": "2026-11-15T02:27:50.817Z",
       "employment": "university_employee",
       "fingerprint": "0bdb885f95c7f84a50fdf406a1fa5f175c2a87034c096add540854aff37f73a9"
@@ -860,7 +857,7 @@
       "deadline": "2026-12-30",
       "apply_url": "https://hrmd.person.tu.ac.th/hrmd/pdf/recruit/inTU/other/2026-11-25-13-26-34-recruitment_257.pdf",
       "source_url": "https://hrmd.person.tu.ac.th/hrmd/inform.php?vsite=recruitment2",
-      "checkedAt": "2026-12-28T22:36:36.050Z",
+      "checkedAt": "2026-12-29T04:41:21.493Z",
       "firstSeen": "2026-11-25T07:44:28.161Z",
       "employment": "university_employee",
       "fingerprint": "e9a3612b2e5d4f91a9d74c38b9cfee0da81781ea2ce7473016bdfe891869bd85"
@@ -1055,7 +1052,7 @@
       "deadline": "2027-01-06",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6299",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-12-08T07:42:57.981Z",
       "employment": "university_employee",
       "fingerprint": "6a6bdab60383228a514ced8aae8292837f4eb72eeced3dedd7d39863c2f59274"
@@ -1070,7 +1067,7 @@
       "deadline": "2027-01-06",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6298",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-12-08T07:42:57.981Z",
       "employment": "university_employee",
       "fingerprint": "078c16960a839b77922e077c24af562ca0da57dfc87593a331dc174bc1f188da"
@@ -1085,7 +1082,7 @@
       "deadline": "2027-01-06",
       "apply_url": "https://www.cmru.ac.th/news/20261202-3",
       "source_url": "https://www.cmru.ac.th/",
-      "checkedAt": "2026-12-28T22:36:39.725Z",
+      "checkedAt": "2026-12-29T04:41:24.702Z",
       "firstSeen": "2026-12-17T15:52:23.953Z",
       "employment": "university_employee",
       "fingerprint": "f5b82b25dea0ecf4636b925255c32491147878c1b0372495744b7d24ff4a6e16"
@@ -1295,7 +1292,7 @@
       "deadline": "2027-01-12",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6302",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-12-15T03:00:17.352Z",
       "employment": "university_employee",
       "fingerprint": "c240351b4060e11373e98c8c41bed3c7972fea9699bda0b525d7b78a33a8789f"
@@ -1385,7 +1382,7 @@
       "deadline": "2027-01-15",
       "apply_url": "https://hrmd.person.tu.ac.th/hrmd/pdf/recruit/inTU/other/2026-12-14-09-58-06-recruitment_261.pdf",
       "source_url": "https://hrmd.person.tu.ac.th/hrmd/inform.php?vsite=recruitment2",
-      "checkedAt": "2026-12-28T22:36:36.050Z",
+      "checkedAt": "2026-12-29T04:41:21.493Z",
       "firstSeen": "2026-12-15T23:20:44.645Z",
       "employment": "university_employee",
       "fingerprint": "99133ce73b0e2b1a86bed964c914178d84941af7dd7a18e612630a1d08ea5a08"
@@ -1415,7 +1412,7 @@
       "deadline": "2027-01-15",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6307",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-12-18T06:42:47.814Z",
       "employment": "university_employee",
       "fingerprint": "e580e479848039f0dd58413e9e04bb05dd95ba45be61f6d5a7df435f42e50021"
@@ -1520,7 +1517,7 @@
       "deadline": "2027-01-21",
       "apply_url": "https://personnel.up.ac.th/job.aspx",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:37.425Z",
+      "checkedAt": "2026-12-29T04:41:26.561Z",
       "firstSeen": "2026-11-26T11:15:04.470Z",
       "employment": "university_employee",
       "fingerprint": "12382b5f919951eb2f062a294b247d380ec1f4ba318bf9ef05d17fe625e525de"
@@ -1535,7 +1532,7 @@
       "deadline": "2027-01-21",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6321",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-12-23T10:18:34.945Z",
       "employment": "university_employee",
       "fingerprint": "81d2f0c24bf833d008e0e49c3f647a5d8187ff739356f8eb8c54f378cd274edc"
@@ -1550,7 +1547,7 @@
       "deadline": "2027-01-21",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6320",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-12-23T10:18:34.945Z",
       "employment": "university_employee",
       "fingerprint": "702a3a1701d278abaf855a4b841b11fe8364fa18d2ef2fd060456599c609564a"
@@ -1565,7 +1562,7 @@
       "deadline": "2027-01-21",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6318",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-12-23T10:18:34.945Z",
       "employment": "university_employee",
       "fingerprint": "dc1d1b2a6a6109851e3771fcc353a8e2ac2ca497566cdc3c1cca34a51c7b1d8b"
@@ -1580,7 +1577,7 @@
       "deadline": "2027-01-21",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6317",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-12-23T10:18:34.945Z",
       "employment": "university_employee",
       "fingerprint": "521ab016ebcac695b80a15385e634a88e93ac290dc7425f9e070dc75bbd8ee94"
@@ -1595,7 +1592,7 @@
       "deadline": "2027-01-21",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6324",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-12-24T03:24:41.840Z",
       "employment": "university_employee",
       "fingerprint": "08408ab9d6b3069f5558ea22e0cc34072929c6c0906dc0541acf8b45db8b57a1"
@@ -1610,7 +1607,7 @@
       "deadline": "2027-01-21",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6323",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-12-24T03:24:41.840Z",
       "employment": "university_employee",
       "fingerprint": "f05be854a480d94fd3a7da949876eb964a573e72a6b5a67a940bdd76d2ecd8ef"
@@ -1625,7 +1622,7 @@
       "deadline": "2027-01-21",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6322",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-12-24T03:24:41.840Z",
       "employment": "university_employee",
       "fingerprint": "1c8443c67f0d6b5c638f8b30e6cf6381acbedb058ffe6b78141ab84ce1b3943a"
@@ -1700,7 +1697,7 @@
       "deadline": "2027-01-22",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6309",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-12-22T09:04:32.423Z",
       "employment": "university_employee",
       "fingerprint": "c58900997b0ddc7aef5841e77f3d5af2410cf718f43779232fadd528034fc6b7"
@@ -1745,10 +1742,10 @@
       "deadline": "2027-01-22",
       "apply_url": "https://muhr.mahidol.ac.th/E-Recruitment/user/job/view.php?id=14961",
       "source_url": "https://muhr.mahidol.ac.th/E-Recruitment/index.php",
-      "checkedAt": "2026-12-28T22:37:26.861Z",
+      "checkedAt": "2026-12-29T04:42:13.199Z",
       "firstSeen": "2026-12-28T11:45:26.347Z",
       "employment": "university_employee",
-      "fingerprint": "e560f5bb590d6730db6b3bd6e4301995ed079ea9a2a90d33a6632d24fe1921ba"
+      "fingerprint": "6b00d3db2f7b6a1e23ddb6c6271b15d62ded0799d3fdb53b0f29f46f0c46d442"
     },
     {
       "id": "uni-ab4ee759ce-57a8c136f9631308b299",
@@ -1760,7 +1757,7 @@
       "deadline": "2027-01-24",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6335",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.195Z",
       "firstSeen": "2026-12-28T11:44:38.449Z",
       "employment": "university_employee",
       "fingerprint": "ad29c29de9d681d8f545e390cd4907461ddf76cf96f3fefe5040c970654bdbde"
@@ -1775,7 +1772,7 @@
       "deadline": "2027-01-25",
       "apply_url": "https://personnel.up.ac.th/Job.aspx",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-11-26T11:15:08.714Z",
       "employment": "university_employee",
       "fingerprint": "2f8851938ea17bd22def0012a234fb3c6178369658ac35001acbe73eae8b459b"
@@ -1790,7 +1787,7 @@
       "deadline": "2027-01-25",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6331",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.195Z",
       "firstSeen": "2026-12-28T02:53:56.776Z",
       "employment": "university_employee",
       "fingerprint": "9d0110686f49a975d5e431f6b71b336cc5eb70e962bf3cbdaecda875e26d6045"
@@ -1805,7 +1802,7 @@
       "deadline": "2027-01-26",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6295",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-11-27T11:10:56.307Z",
       "employment": "university_employee",
       "fingerprint": "124009fb2fdb9fbd8db04199220ee6ea81dd8830bee5486479a6e9f0eb420bc9"
@@ -1865,7 +1862,7 @@
       "deadline": "2027-01-29",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6275",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-11-26T18:07:22.118Z",
       "employment": "university_employee",
       "fingerprint": "c139c9101fa5e3dd5ca521b01ef96f02565cf0a9f3c9089aab047735afa9dd00"
@@ -1880,7 +1877,7 @@
       "deadline": "2027-01-29",
       "apply_url": "https://hrmd.person.tu.ac.th/hrmd/pdf/recruit/inTU/other/2026-12-15-11-02-45-recruitment_262.pdf",
       "source_url": "https://hrmd.person.tu.ac.th/hrmd/inform.php?vsite=recruitment2",
-      "checkedAt": "2026-12-28T22:36:36.050Z",
+      "checkedAt": "2026-12-29T04:41:21.493Z",
       "firstSeen": "2026-12-15T23:20:44.644Z",
       "employment": "university_employee",
       "fingerprint": "42f20d5ba62b30523c3c3e290b0cf131976378723680e0c5d72a56cbebc9cf65"
@@ -1940,10 +1937,10 @@
       "deadline": "2027-01-31",
       "apply_url": "https://muhr.mahidol.ac.th/E-Recruitment/user/job/view.php?id=14960",
       "source_url": "https://muhr.mahidol.ac.th/E-Recruitment/index.php",
-      "checkedAt": "2026-12-28T22:37:26.861Z",
+      "checkedAt": "2026-12-29T04:42:13.505Z",
       "firstSeen": "2026-12-28T11:45:32.707Z",
       "employment": "university_employee",
-      "fingerprint": "94eef88aab7da7338d5b237348d831eff8b51addad8b9fbe09c908044cf88c12"
+      "fingerprint": "26843a416299a3a3caaaaf1760aa342b58fae540881e259115badaa94c394d72"
     },
     {
       "id": "mu-2960c421188b6fd0500b",
@@ -1985,7 +1982,7 @@
       "deadline": "2027-02-03",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6301",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-12-08T09:32:12.839Z",
       "employment": "university_employee",
       "fingerprint": "3cf817cc42ce6f5c5c5f5b3942f3a5139ec400c040e1ef28c045e386b51e7326"
@@ -2000,7 +1997,7 @@
       "deadline": "2027-02-05",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6326",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.195Z",
       "firstSeen": "2026-12-24T03:24:41.840Z",
       "employment": "university_employee",
       "fingerprint": "8996c9badbf4e9f9508b2da77eada4f000f6e8765960ca3e97c5903e64c43d4f"
@@ -2015,7 +2012,7 @@
       "deadline": "2027-02-06",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6330",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.195Z",
       "firstSeen": "2026-12-24T11:38:47.637Z",
       "employment": "university_employee",
       "fingerprint": "16415f95a8d0b8e69140254db4617435247ee3bbb00bbd75736baa230d82e77b"
@@ -2045,7 +2042,7 @@
       "deadline": "2027-02-26",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6306",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-12-15T23:21:07.820Z",
       "employment": "university_employee",
       "fingerprint": "f82cddcfa1b6c0fee4389b1088de282afebf64fe0f6ae55f14a466f9576323fa"
@@ -2060,7 +2057,7 @@
       "deadline": "2027-02-26",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6305",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.196Z",
       "firstSeen": "2026-12-15T23:21:07.820Z",
       "employment": "university_employee",
       "fingerprint": "2af03dedec89beb351b3dea7c6bdd4f925b4ba361ff2998b2c78bfdf60f49504"
@@ -2090,7 +2087,7 @@
       "deadline": "2027-02-28",
       "apply_url": "https://personnel.up.ac.th/JobRead.aspx?id=6333",
       "source_url": "https://personnel.up.ac.th/default",
-      "checkedAt": "2026-12-28T22:36:40.937Z",
+      "checkedAt": "2026-12-29T04:41:31.195Z",
       "firstSeen": "2026-12-28T11:44:38.449Z",
       "employment": "university_employee",
       "fingerprint": "cdc7dadc2a142e8522d7b9d2f8d53814ccf39cc617c83b29246ad2829f592e2a"
@@ -2126,15 +2123,15 @@
       "fingerprint": "357df8962440eb8243e55443663e7ca5524b85d1a718b25525c0a4c9deef330b"
     }
   ],
-  "lastAttempt": "2026-12-28T22:35:57.194Z",
+  "lastAttempt": "2026-12-29T04:40:45.446Z",
   "updateMode": "github-actions-free",
   "requiresLocalComputer": false,
   "cloudRun": {
-    "startedAt": "2026-12-28T22:35:57.194Z",
-    "completedAt": "2026-12-28T22:37:36.680Z",
+    "startedAt": "2026-12-29T04:40:45.446Z",
+    "completedAt": "2026-12-29T04:42:25.102Z",
     "checked": 130,
     "total": 130,
-    "readable": 78,
-    "runUrl": "https://github.com/KsisZz/ha-ma-ngan-mahalai-woei/actions/runs/52400401496"
+    "readable": 81,
+    "runUrl": "https://github.com/KsisZz/ha-ma-ngan-mahalai-woei/actions/runs/52450495711"
   }
 }
